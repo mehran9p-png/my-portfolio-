@@ -1,154 +1,5 @@
 [
   {
-    "timestamp": "2026-10-19T23:18:00.976497+00:00",
-    "usdt_toman": 259721,
-    "total_nav_toman": 238416153,
-    "total_nav_usd": 917.97,
-    "stocks_toman": 20159172,
-    "crypto_toman": 107256981,
-    "crypto_usd": 412.97,
-    "nft_toman": 58000000,
-    "cash_toman": 53000000,
-    "market_radar": {
-      "btc_usd": 81958.0,
-      "btc_change": 0.32,
-      "eth_usd": 2404.49,
-      "eth_change": 0.64,
-      "sol_usd": 105.01,
-      "sol_change": 1.22
-    },
-    "stocks_detail": [
-      {
-        "symbol": "فپنتا",
-        "name": "فپنتا (لوله و پروفیل سپنتا)",
-        "qty": 1489,
-        "price_toman": 4725,
-        "change_pct": 0.0,
-        "val_toman": 7035525,
-        "stop_loss": 4250,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "وفیروزه",
-        "name": "وفیروزه (صندوق سهامی فیروزه)",
-        "qty": 7749,
-        "price_toman": 615,
-        "change_pct": 0.0,
-        "val_toman": 4765635,
-        "stop_loss": 550,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "شپدیس",
-        "name": "شپدیس (پتروشیمی پردیس)",
-        "qty": 3139,
-        "price_toman": 1266,
-        "change_pct": 0.0,
-        "val_toman": 3973974,
-        "stop_loss": 1140,
-        "is_dollar": true,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "فهامون",
-        "name": "فهامون (سرمایه‌گذاری هامون)",
-        "qty": 3607,
-        "price_toman": 659,
-        "change_pct": 0.0,
-        "val_toman": 2377013,
-        "stop_loss": 590,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "فکور",
-        "name": "فکور (فکور صنعت تهران)",
-        "qty": 1240,
-        "price_toman": 632,
-        "change_pct": 0.0,
-        "val_toman": 783680,
-        "stop_loss": 570,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "فپردیس",
-        "name": "فپردیس (سرمایه‌گذاری پردیس)",
-        "qty": 62,
-        "price_toman": 8858,
-        "change_pct": 0.0,
-        "val_toman": 549196,
-        "stop_loss": 8000,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "وسرمایه",
-        "name": "وسرمایه (بانک سرمایه)",
-        "qty": 658,
-        "price_toman": 463,
-        "change_pct": 0.0,
-        "val_toman": 304654,
-        "stop_loss": 415,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "زشک",
-        "name": "زشک (کشت و دامداری فکا)",
-        "qty": 211,
-        "price_toman": 1293,
-        "change_pct": 0.0,
-        "val_toman": 272823,
-        "stop_loss": 1160,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      },
-      {
-        "symbol": "فساپ",
-        "name": "فساپ (سایپا آذین)",
-        "qty": 212,
-        "price_toman": 456,
-        "change_pct": 0.0,
-        "val_toman": 96672,
-        "stop_loss": 410,
-        "is_dollar": false,
-        "source": "پایه (آفلاین)"
-      }
-    ],
-    "crypto_detail": [
-      {
-        "symbol": "LUSD",
-        "name": "Liquity USD (ذخیره شکار کف)",
-        "qty": 406.9,
-        "price_usd": 1.003,
-        "change_pct": -0.12,
-        "val_usd": 408.12,
-        "val_toman": 105997335
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum (گس و ذخیره)",
-        "qty": 0.002,
-        "price_usd": 2404.49,
-        "change_pct": 0.64,
-        "val_usd": 4.81,
-        "val_toman": 1249258
-      },
-      {
-        "symbol": "ARKM",
-        "name": "Arkham Intelligence",
-        "qty": 0.374,
-        "price_usd": 0.116551,
-        "change_pct": 2.81,
-        "val_usd": 0.04,
-        "val_toman": 10389
-      }
-    ]
-  },
-  {
     "timestamp": "2026-10-20T00:15:00.436132+00:00",
     "usdt_toman": 259721,
     "total_nav_toman": 238307071,
@@ -107276,6 +107127,155 @@
         "change_pct": 1.46,
         "val_usd": 0.02,
         "val_toman": 5960
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T22:42:52.018542+00:00",
+    "usdt_toman": 298922,
+    "total_nav_toman": 264133723,
+    "total_nav_usd": 883.62,
+    "stocks_toman": 29909107,
+    "crypto_toman": 123224616,
+    "crypto_usd": 412.23,
+    "nft_toman": 58000000,
+    "cash_toman": 53000000,
+    "market_radar": {
+      "btc_usd": 47488.0,
+      "btc_change": -0.8,
+      "eth_usd": 1434.06,
+      "eth_change": -1.56,
+      "sol_usd": 59.88,
+      "sol_change": 0.89
+    },
+    "stocks_detail": [
+      {
+        "symbol": "فپنتا",
+        "name": "فپنتا (لوله و پروفیل سپنتا)",
+        "qty": 1489,
+        "price_toman": 4725,
+        "change_pct": 0.0,
+        "val_toman": 7035525,
+        "stop_loss": 4250,
+        "is_dollar": false,
+        "source": "پایه (آفلاین)"
+      },
+      {
+        "symbol": "وفیروزه",
+        "name": "وفیروزه (صندوق سهامی فیروزه)",
+        "qty": 7749,
+        "price_toman": 615,
+        "change_pct": 0.0,
+        "val_toman": 4765635,
+        "stop_loss": 550,
+        "is_dollar": false,
+        "source": "پایه (آفلاین)"
+      },
+      {
+        "symbol": "شپدیس",
+        "name": "شپدیس (پتروشیمی پردیس)",
+        "qty": 3139,
+        "price_toman": 3953,
+        "change_pct": 3.0,
+        "val_toman": 12408467,
+        "stop_loss": 1140,
+        "is_dollar": true,
+        "source": "زنده (TSETMC)"
+      },
+      {
+        "symbol": "فهامون",
+        "name": "فهامون (سرمایه‌گذاری هامون)",
+        "qty": 3607,
+        "price_toman": 659,
+        "change_pct": 0.0,
+        "val_toman": 2377013,
+        "stop_loss": 590,
+        "is_dollar": false,
+        "source": "پایه (آفلاین)"
+      },
+      {
+        "symbol": "فکور",
+        "name": "فکور (فکور صنعت تهران)",
+        "qty": 1240,
+        "price_toman": 1695,
+        "change_pct": -1.63,
+        "val_toman": 2101800,
+        "stop_loss": 570,
+        "is_dollar": false,
+        "source": "زنده (TSETMC)"
+      },
+      {
+        "symbol": "فپردیس",
+        "name": "فپردیس (سرمایه‌گذاری پردیس)",
+        "qty": 62,
+        "price_toman": 8858,
+        "change_pct": 0.0,
+        "val_toman": 549196,
+        "stop_loss": 8000,
+        "is_dollar": false,
+        "source": "پایه (آفلاین)"
+      },
+      {
+        "symbol": "وسرمایه",
+        "name": "وسرمایه (بانک سرمایه)",
+        "qty": 658,
+        "price_toman": 428,
+        "change_pct": -0.7,
+        "val_toman": 281624,
+        "stop_loss": 415,
+        "is_dollar": false,
+        "source": "زنده (TSETMC)"
+      },
+      {
+        "symbol": "زشک",
+        "name": "زشک (کشت و دامداری فکا)",
+        "qty": 211,
+        "price_toman": 1293,
+        "change_pct": 0.0,
+        "val_toman": 272823,
+        "stop_loss": 1160,
+        "is_dollar": false,
+        "source": "پایه (آفلاین)"
+      },
+      {
+        "symbol": "فساپ",
+        "name": "فساپ (سایپا آذین)",
+        "qty": 212,
+        "price_toman": 552,
+        "change_pct": 0.55,
+        "val_toman": 117024,
+        "stop_loss": 410,
+        "is_dollar": false,
+        "source": "زنده (TSETMC)"
+      }
+    ],
+    "crypto_detail": [
+      {
+        "symbol": "LUSD",
+        "name": "Liquity USD (ذخیره شکار کف)",
+        "qty": 406.9,
+        "price_usd": 1.006,
+        "change_pct": -0.23,
+        "val_usd": 409.34,
+        "val_toman": 122360731
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum (گس و ذخیره)",
+        "qty": 0.002,
+        "price_usd": 1434.06,
+        "change_pct": -1.56,
+        "val_usd": 2.87,
+        "val_toman": 857906
+      },
+      {
+        "symbol": "ARKM",
+        "name": "Arkham Intelligence",
+        "qty": 0.374,
+        "price_usd": 0.05729,
+        "change_pct": -2.35,
+        "val_usd": 0.02,
+        "val_toman": 5978
       }
     ]
   }
